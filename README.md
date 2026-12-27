@@ -189,49 +189,29 @@ Something new is being engineered. Watch this space.
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="25%">
+<img src="https://img.shields.io/github/followers/saqib-ai18?style=flat-square&logo=github&label=FOLLOWERS&labelColor=111A33&color=2DD4BF"/>
+<img src="https://img.shields.io/badge/PUBLIC_REPOS-10-A78BFA?style=flat-square&logo=github&logoColor=black"/>
 
-◈ **FOLLOWERS**<br/><br/>
-<img src="https://img.shields.io/github/followers/saqib-ai18?style=flat-square&logo=github&label=&labelColor=111A33&color=2DD4BF"/>
+<br/><br/>
 
-</td>
-<td align="center" width="25%">
+</div>
 
-◈ **SENTRA**<br/><br/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/Sentra?style=flat-square&logo=github&label=stars&labelColor=111A33&color=A78BFA"/>
+```mermaid
+pie showData
+    title Primary Languages Across Public Repositories
+    "Python" : 5
+    "CSS" : 2
+    "TypeScript" : 1
+```
 
-</td>
-<td align="center" width="25%">
+<div align="center">
 
-◈ **CHURNIQ**<br/><br/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/customer-churn-prediction?style=flat-square&logo=github&label=stars&labelColor=111A33&color=A78BFA"/>
+*Snapshot of primary languages across 8 original repositories with a detected language. Forks and repositories without a language are excluded.*
 
-</td>
-<td align="center" width="25%">
+<br/>
 
-◈ **INSIGHTIQ**<br/><br/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/InsightIQ?style=flat-square&logo=github&label=stars&labelColor=111A33&color=A78BFA"/>
-
-</td>
-</tr>
-<tr>
-<td align="center" colspan="2">
-
-◈ **AI DATA ANALYST**<br/><br/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/ai-data-analyst?style=flat-square&logo=github&label=stars&labelColor=111A33&color=A78BFA"/>
-
-</td>
-<td align="center" colspan="2">
-
-◈ **EXPLORE**<br/><br/>
 <a href="https://github.com/saqib-ai18?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-2DD4BF?style=flat-square&logo=github&logoColor=black"/></a>
 <a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/CONTRIBUTIONS-A78BFA?style=flat-square&logo=github&logoColor=black"/></a>
-
-</td>
-</tr>
-</table>
 
 </div>
 
