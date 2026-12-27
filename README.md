@@ -189,41 +189,14 @@ Something new is being engineered. Watch this space.
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/saqib-ai18?style=flat-square&logo=github&label=FOLLOWERS&labelColor=111A33&color=2DD4BF"/>
-<img src="https://img.shields.io/badge/PUBLIC_REPOS-10-A78BFA?style=flat-square&logo=github&logoColor=black"/>
+<img src="https://raw.githubusercontent.com/saqib-ai18/saqib-ai18/main/language-donut.svg" width="520" alt="Primary languages and total commits"/>
 
 <br/><br/>
-
-</div>
-
-```mermaid
-pie showData
-    title Primary Languages Across Public Repositories
-    "Python" : 5
-    "CSS" : 2
-    "TypeScript" : 1
-```
-
-<div align="center">
-
-*Snapshot of primary languages across 8 original repositories with a detected language. Forks and repositories without a language are excluded.*
-
-<br/>
 
 <a href="https://github.com/saqib-ai18?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-2DD4BF?style=flat-square&logo=github&logoColor=black"/></a>
 <a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/CONTRIBUTIONS-A78BFA?style=flat-square&logo=github&logoColor=black"/></a>
 
 </div>
-
----
-
-## `05` / ESTABLISH CONNECTION
-
-<div align="center">
-
-**Building something ambitious with AI? Let's talk.**
-
-<br/>
 
 <a href="https://saqib-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-2DD4BF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 <a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-A78BFA?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
