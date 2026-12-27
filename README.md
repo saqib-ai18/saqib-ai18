@@ -189,9 +189,11 @@ Something new is being engineered. Watch this space.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/saqib-ai18/saqib-ai18/main/language-donut.svg" width="520" alt="Primary languages and total commits"/>
+<img src="https://quickchart.io/chart?c={type:'doughnut',data:{labels:['Python','CSS','TypeScript'],datasets:[{data:[5,2,1],backgroundColor:['%232DD4BF','%23A78BFA','%2338BDF8']}]},options:{plugins:{legend:{position:'right',labels:{color:'%23E5E7EB'}}}}}&backgroundColor=%23111A33&width=520&height=300" width="520" alt="Primary languages donut chart"/>
 
-<br/><br/>
+**74 total commits**
+
+<br/>
 
 <a href="https://github.com/saqib-ai18?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-2DD4BF?style=flat-square&logo=github&logoColor=black"/></a>
 <a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/CONTRIBUTIONS-A78BFA?style=flat-square&logo=github&logoColor=black"/></a>
