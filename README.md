@@ -1,16 +1,16 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:05050A,40:0F0F2D,75:1B1B4B,100:00D9FF&text=SAQIB%20KOLKAR&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20AGENTIC%20SYSTEMS&descAlignY=60&descSize=16&descColor=00D9FF&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0B0F,40:1A1208,75:3A1F0A,100:FF6B2C&text=SAQIB%20KOLKAR&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20AGENTIC%20SYSTEMS&descAlignY=60&descSize=16&descColor=FFB020&animation=twinkling" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&multiline=true&width=800&height=90&lines=%3E+Building+intelligent+systems+that+think+and+act;%3E+Engineering+LLM-powered+applications+for+production;%3E+Designing+AI+agents+and+MCP+infrastructure;%3E+Turning+raw+data+into+decisions" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=FF6B2C&center=true&vCenter=true&multiline=true&width=800&height=90&lines=%3E+Building+intelligent+systems+that+think+and+act;%3E+Engineering+LLM-powered+applications+for+production;%3E+Designing+AI+agents+and+MCP+infrastructure;%3E+Turning+raw+data+into+decisions" />
 
 <br/><br/>
 
-<a href="https://saqib-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/"><img src="https://img.shields.io/badge/LINKEDIN-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:saqibsaakii@gmail.com"><img src="https://img.shields.io/badge/CONTACT-00D9FF?style=for-the-badge&logo=gmail&logoColor=black"/></a>
+<a href="https://saqib-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-FF6B2C?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/"><img src="https://img.shields.io/badge/LINKEDIN-FFB020?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
+<a href="mailto:saqibsaakii@gmail.com"><img src="https://img.shields.io/badge/CONTACT-FF6B2C?style=for-the-badge&logo=gmail&logoColor=black"/></a>
 <a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
@@ -56,10 +56,10 @@ I build software where AI is a working part of the system, not a feature bolted 
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/LLMs-7B61FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative_AI-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Agents-7B61FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MCP-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-FF6B2C?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/Generative_AI-FFB020?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/AI_Agents-FF6B2C?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/MCP-FFB020?style=for-the-badge&logoColor=black"/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
 <img src="https://img.shields.io/badge/NVIDIA_NIM-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
@@ -74,8 +74,8 @@ I build software where AI is a working part of the system, not a feature bolted 
 
 ### ◈ MCP Security Gateway for AI Agents
 
-<img src="https://img.shields.io/badge/AI_SECURITY-00D9FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/MCP_INFRASTRUCTURE-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_SECURITY-FF6B2C?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/MCP_INFRASTRUCTURE-FFB020?style=flat-square&logoColor=black"/>
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square"/>
 
 Sentra sits between AI agents and upstream Model Context Protocol servers, inspecting every tool call before it leaves and every result before it returns.
@@ -113,8 +113,8 @@ flowchart LR
 ### ◈ CHURNIQ
 **Intelligent Customer Churn Analytics**
 
-<img src="https://img.shields.io/badge/ML-7B61FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/PREDICTIVE-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/ML-FF6B2C?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/PREDICTIVE-FFB020?style=flat-square&logoColor=black"/>
 
 End-to-end ML application that predicts churn, flags high-risk customers, and generates AI-driven business insights.
 
@@ -133,8 +133,8 @@ End-to-end ML application that predicts churn, flags high-risk customers, and ge
 ### ◈ AI DATA ANALYST
 **Conversational Data Analytics**
 
-<img src="https://img.shields.io/badge/LLM_APP-7B61FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/DATA-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLM_APP-FF6B2C?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/DATA-FFB020?style=flat-square&logoColor=black"/>
 
 Upload a dataset and explore it through natural-language questions.
 
@@ -155,8 +155,8 @@ Upload a dataset and explore it through natural-language questions.
 ### ◈ INSIGHTIQ
 **AI-Powered Data Analysis Platform**
 
-<img src="https://img.shields.io/badge/GEN_AI-00D9FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/FULL_STACK-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/GEN_AI-FF6B2C?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/FULL_STACK-FFB020?style=flat-square&logoColor=black"/>
 
 Full-stack platform pairing a modern frontend with a Python backend and LLM-driven analysis.
 
@@ -175,7 +175,7 @@ Full-stack platform pairing a modern frontend with a Python backend and LLM-driv
 ### ◈ RESERVED
 **Next system in development**
 
-<img src="https://img.shields.io/badge/IN_DEVELOPMENT-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/IN_DEVELOPMENT-FFB020?style=flat-square&logoColor=black"/>
 
 Something new is being engineered. Watch this space.
 
@@ -194,25 +194,25 @@ Something new is being engineered. Watch this space.
 <td align="center" width="25%">
 
 ◈ **FOLLOWERS**<br/><br/>
-<img src="https://img.shields.io/github/followers/saqib-ai18?style=flat-square&logo=github&label=&labelColor=0F0F2D&color=00D9FF"/>
+<img src="https://img.shields.io/github/followers/saqib-ai18?style=flat-square&logo=github&label=&labelColor=1A1A22&color=FF6B2C"/>
 
 </td>
 <td align="center" width="25%">
 
 ◈ **SENTRA**<br/><br/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/Sentra?style=flat-square&logo=github&label=stars&labelColor=0F0F2D&color=7B61FF"/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/Sentra?style=flat-square&logo=github&label=stars&labelColor=1A1A22&color=FFB020"/>
 
 </td>
 <td align="center" width="25%">
 
 ◈ **CHURNIQ**<br/><br/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/customer-churn-prediction?style=flat-square&logo=github&label=stars&labelColor=0F0F2D&color=7B61FF"/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/customer-churn-prediction?style=flat-square&logo=github&label=stars&labelColor=1A1A22&color=FFB020"/>
 
 </td>
 <td align="center" width="25%">
 
 ◈ **INSIGHTIQ**<br/><br/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/InsightIQ?style=flat-square&logo=github&label=stars&labelColor=0F0F2D&color=7B61FF"/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/InsightIQ?style=flat-square&logo=github&label=stars&labelColor=1A1A22&color=FFB020"/>
 
 </td>
 </tr>
@@ -220,14 +220,14 @@ Something new is being engineered. Watch this space.
 <td align="center" colspan="2">
 
 ◈ **AI DATA ANALYST**<br/><br/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/ai-data-analyst?style=flat-square&logo=github&label=stars&labelColor=0F0F2D&color=7B61FF"/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/ai-data-analyst?style=flat-square&logo=github&label=stars&labelColor=1A1A22&color=FFB020"/>
 
 </td>
 <td align="center" colspan="2">
 
 ◈ **EXPLORE**<br/><br/>
-<a href="https://github.com/saqib-ai18?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-00D9FF?style=flat-square&logo=github&logoColor=black"/></a>
-<a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/CONTRIBUTIONS-7B61FF?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/saqib-ai18?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-FF6B2C?style=flat-square&logo=github&logoColor=black"/></a>
+<a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/CONTRIBUTIONS-FFB020?style=flat-square&logo=github&logoColor=black"/></a>
 
 </td>
 </tr>
@@ -245,13 +245,13 @@ Something new is being engineered. Watch this space.
 
 <br/>
 
-<a href="https://saqib-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:saqibsaakii@gmail.com"><img src="https://img.shields.io/badge/EMAIL-saqibsaakii%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://saqib-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-FF6B2C?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-FFB020?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
+<a href="mailto:saqibsaakii@gmail.com"><img src="https://img.shields.io/badge/EMAIL-saqibsaakii%40gmail.com-FF6B2C?style=for-the-badge&logo=gmail&logoColor=black"/></a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00D9FF,40:1B1B4B,75:0F0F2D,100:05050A"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:FF6B2C,40:3A1F0A,75:1A1208,100:0B0B0F"/>
 
 **ENGINEERING THE NEXT GENERATION OF INTELLIGENT SYSTEMS.**
 
