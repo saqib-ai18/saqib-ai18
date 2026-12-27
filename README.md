@@ -189,12 +189,16 @@ Something new is being engineered. Watch this space.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&hide_border=true&bg_color=05050A&title_color=00D9FF&icon_color=7B61FF&text_color=FFFFFF&ring_color=00D9FF" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&hide_border=true&bg_color=05050A&title_color=00D9FF&text_color=FFFFFF" />
+<img src="https://img.shields.io/github/followers/saqib-ai18?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=05050A&color=00D9FF"/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/Sentra?style=for-the-badge&logo=github&label=SENTRA%20STARS&labelColor=05050A&color=7B61FF"/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/customer-churn-prediction?style=for-the-badge&logo=github&label=CHURNIQ%20STARS&labelColor=05050A&color=7B61FF"/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/InsightIQ?style=for-the-badge&logo=github&label=INSIGHTIQ%20STARS&labelColor=05050A&color=7B61FF"/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/ai-data-analyst?style=for-the-badge&logo=github&label=DATA%20ANALYST%20STARS&labelColor=05050A&color=7B61FF"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=saqib-ai18&bg_color=05050A&color=00d9ff&line=7b61ff&point=ffffff&area=true&hide_border=true" />
+<a href="https://github.com/saqib-ai18?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+<a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/CONTRIBUTION_GRAPH-7B61FF?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
