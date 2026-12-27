@@ -1,106 +1,215 @@
-# Saqib Kolkar
-### AI Engineer | Generative AI | LLM Applications
+<!-- ==================== HERO ==================== -->
 
-I build practical AI applications and intelligent systems, with a focus on Large Language Models, AI agents, machine learning, and backend development.
+<div align="center">
 
-I enjoy turning ideas into functional software — from developing AI-powered applications to exploring the security and infrastructure behind AI systems.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090F,50:151536,100:00D9FF&text=SAQIB%20KOLKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20LLM%20SYSTEMS&descAlignY=58&descSize=14&animation=fadeIn" />
 
-[Portfolio](https://saqib-portfolio-psi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/saqib-kolkar-3222a6379/) · [Email](mailto:saqibsaakii@gmail.com)
+<br/>
 
----
+<a href="https://saqib-portfolio-psi.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/">
+<img src="https://img.shields.io/badge/LINKEDIN-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:saqibsaakii@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT-00D9FF?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
+<a href="https://github.com/saqib-ai18">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-## About
+<br/><br/>
 
-- B.E. in Artificial Intelligence and Machine Learning.
-- Interested in Generative AI, LLM applications, and AI agent systems.
-- Experience building and deploying Python-based AI applications.
-- Interested in MCP, AI security, and production-oriented software engineering.
-- Continuously improving through hands-on development and experimentation.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Engineering+LLM-Powered+Applications;Exploring+AI+Agents+%26+MCP;Turning+Ideas+Into+Working+Software" />
 
-## Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Programming | Python, SQL, JavaScript, TypeScript |
-| AI & Machine Learning | PyTorch, Scikit-learn, XGBoost, Computer Vision |
-| Generative AI | LLMs, LangChain, Prompt Engineering, NVIDIA NIM, MCP |
-| Backend | FastAPI, Django, Streamlit |
-| Data | Pandas, NumPy, PostgreSQL, SQLite |
-| Tools & Infrastructure | Git, GitHub, Docker, AWS |
+</div>
 
 ---
 
-## Selected Projects
+<!-- ==================== INTRO ==================== -->
 
-### 01. Sentra — MCP Security Gateway
+## `01` / SYSTEM PROFILE
 
-A security gateway for the Model Context Protocol (MCP), positioned between AI agents and upstream MCP servers to inspect tool arguments and results.
+```yaml
+name: Saqib Kolkar
+role: AI Engineer
+education: B.E. Artificial Intelligence & Machine Learning
 
-- Detects and blocks supported sensitive information.
-- Maintains per-connection secret memory.
-- Records security events using SQLite without storing raw sensitive data.
-- Built using the official MCP Python SDK and Streamable HTTP.
-- Containerized with Docker and deployed on Render.
+focus:
+  - Generative AI & LLM Applications
+  - AI Agents & MCP Infrastructure
+  - Machine Learning
+  - Backend Engineering
 
-**Technologies:** Python · MCP · SQLite · Docker · Uvicorn · Pytest
+currently_interested_in:
+  - AI Security
+  - Agentic Systems
+  - Production-oriented AI Applications
 
-[Repository](https://github.com/saqib-ai18/Sentra) · [Live Endpoint](https://sentra-kr6u.onrender.com/mcp)
+mindset: Build. Experiment. Engineer. Improve.
+```
 
-### 02. CHURNIQ — Customer Churn Prediction
-
-An end-to-end machine learning application for predicting customer churn and identifying customers at risk of leaving.
-
-- Implements Logistic Regression and XGBoost.
-- Provides churn probabilities and customer risk classifications.
-- Includes an interactive analytics dashboard.
-- Integrates NVIDIA Nemotron for AI-powered business insights.
-
-**Technologies:** Python · Pandas · Scikit-learn · XGBoost · Streamlit · Plotly
-
-[Repository](https://github.com/saqib-ai18/customer-churn-prediction) · [Live Demo](https://churniq-ai18.streamlit.app/)
-
-### 03. InsightIQ — AI-Powered Data Analysis
-
-An AI-powered data analysis application combining a web interface, Python backend, and LLM integration to help users explore and understand datasets.
-
-- Built with React and FastAPI.
-- Uses Pandas and DuckDB for data processing.
-- Integrates NVIDIA NIM for AI-powered analysis.
-
-**Technologies:** Python · FastAPI · React · TypeScript · Pandas · DuckDB
-
-[Repository](https://github.com/saqib-ai18/InsightIQ)
-
-### 04. AI Data Analyst Chatbot
-
-A conversational analytics application that allows users to upload CSV and Excel files and interact with their data using natural language.
-
-- Performs data profiling and exploratory analysis.
-- Supports natural-language questions about datasets.
-- Generates statistical insights and interactive visualizations.
-- Integrates NVIDIA Nemotron through an API.
-
-**Technologies:** Python · Streamlit · Pandas · LangChain · Plotly
-
-[Repository](https://github.com/saqib-ai18/ai-data-analyst) · [Live Demo](https://ai-data-analyst-vbxursw8daupwmytt9ddz6.streamlit.app/)
+I enjoy building intelligent applications that combine AI capabilities with practical software engineering. My interests span LLM-powered systems, AI-agent infrastructure, machine learning, and the engineering challenges behind deploying reliable applications.
 
 ---
 
-## GitHub Statistics
+## `02` / TECHNOLOGY MATRIX
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&hide_border=true&theme=transparent)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&hide_border=true&theme=transparent)
+### PROGRAMMING & DATA
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,sql&theme=dark" />
+
+### AI / MACHINE LEARNING
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative_AI-00D9FF?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/NVIDIA_NIM-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-7B61FF?style=flat-square"/>
+
+### BACKEND & DATABASES
+
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,postgres,sqlite&theme=dark" />
+
+### TOOLS & INFRASTRUCTURE
+
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,vscode,linux&theme=dark" />
+
+</div>
 
 ---
 
-## Connect
+## `03` / ENGINEERING SHOWCASE
 
-- **Portfolio:** https://saqib-portfolio-psi.vercel.app/
-- **LinkedIn:** https://www.linkedin.com/in/saqib-kolkar-3222a6379/
-- **Email:** saqibsaakii@gmail.com
-- **GitHub:** https://github.com/saqib-ai18
+### ◈ 01 — SENTRA
+**MCP Security Gateway**
+
+<img src="https://img.shields.io/badge/AI_SECURITY-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/MCP_INFRASTRUCTURE-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square"/>
+
+A security gateway between AI agents and upstream Model Context Protocol servers. Inspects tool arguments and results to identify and block supported sensitive information.
+
+**Core capabilities**
+- Tool argument and response inspection.
+- Sensitive information detection and blocking.
+- Per-connection secret memory.
+- SQLite security audit events without storing raw sensitive data.
+- Streamable HTTP transport using the official MCP Python SDK.
+- Docker-based deployment.
+
+`Python` `MCP` `SQLite` `Docker` `Uvicorn` `Pytest`
+
+[↗ SOURCE CODE](https://github.com/saqib-ai18/Sentra) &nbsp; | &nbsp; [↗ LIVE ENDPOINT](https://sentra-kr6u.onrender.com/mcp)
 
 ---
 
-*Building intelligent applications. Exploring AI systems. Engineering practical solutions.*
+### ◈ 02 — CHURNIQ
+**Intelligent Customer Churn Analytics**
+
+<img src="https://img.shields.io/badge/MACHINE_LEARNING-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/PREDICTIVE_ANALYTICS-00D9FF?style=flat-square"/>
+
+An end-to-end machine learning application that predicts customer churn, identifies high-risk customers, and generates AI-powered business insights.
+
+**Core capabilities**
+- Logistic Regression and XGBoost models.
+- Customer churn probability and risk classification.
+- Interactive analytics dashboard.
+- Model performance comparison.
+- NVIDIA Nemotron-powered business insights.
+
+`Python` `Pandas` `Scikit-learn` `XGBoost` `Streamlit` `Plotly`
+
+[↗ SOURCE CODE](https://github.com/saqib-ai18/customer-churn-prediction) &nbsp; | &nbsp; [↗ LIVE DEMO](https://churniq-ai18.streamlit.app/)
+
+---
+
+### ◈ 03 — INSIGHTIQ
+**AI-Powered Data Analysis Platform**
+
+<img src="https://img.shields.io/badge/GENERATIVE_AI-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/FULL_STACK-7B61FF?style=flat-square"/>
+
+An AI-powered data analysis application combining a modern frontend, Python backend, analytical processing, and LLM integration.
+
+**Core capabilities**
+- Natural-language data analysis.
+- Pandas and DuckDB data processing.
+- NVIDIA NIM integration.
+- Interactive web application.
+
+`Python` `FastAPI` `React` `TypeScript` `Pandas` `DuckDB` `NVIDIA NIM`
+
+[↗ SOURCE CODE](https://github.com/saqib-ai18/InsightIQ)
+
+---
+
+### ◈ 04 — AI DATA ANALYST
+**Conversational Data Analytics**
+
+<img src="https://img.shields.io/badge/LLM_APPLICATION-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/DATA_ANALYTICS-00D9FF?style=flat-square"/>
+
+A conversational analytics application that allows users to upload datasets and explore them through natural-language questions.
+
+**Core capabilities**
+- CSV and Excel file analysis.
+- Automated data profiling and exploratory analysis.
+- Natural-language interaction with datasets.
+- Statistical analysis and interactive visualizations.
+
+`Python` `Streamlit` `Pandas` `LangChain` `NVIDIA Nemotron` `Plotly`
+
+[↗ SOURCE CODE](https://github.com/saqib-ai18/ai-data-analyst) &nbsp; | &nbsp; [↗ LIVE DEMO](https://ai-data-analyst-vbxursw8daupwmytt9ddz6.streamlit.app/)
+
+---
+
+## `04` / GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&hide_border=true&bg_color=09090F&title_color=00D9FF&icon_color=7B61FF&text_color=FFFFFF&ring_color=00D9FF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&hide_border=true&bg_color=09090F&title_color=00D9FF&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=saqib-ai18&theme=transparent&hide_border=true&ring=00D9FF&fire=7B61FF&currStreakLabel=00D9FF" />
+
+</div>
+
+---
+
+## `05` / CONNECT
+
+<div align="center">
+
+**Have an interesting AI project or engineering opportunity? Let's connect.**
+
+<br/>
+
+<a href="https://saqib-portfolio-psi.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+`saqibsaakii@gmail.com`
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00D9FF,50:151536,100:09090F"/>
+
+**ENGINEERING THE NEXT GENERATION OF INTELLIGENT SYSTEMS.**
+
+</div>
