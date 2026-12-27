@@ -189,16 +189,49 @@ Something new is being engineered. Watch this space.
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/saqib-ai18?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=05050A&color=00D9FF"/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/Sentra?style=for-the-badge&logo=github&label=SENTRA%20STARS&labelColor=05050A&color=7B61FF"/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/customer-churn-prediction?style=for-the-badge&logo=github&label=CHURNIQ%20STARS&labelColor=05050A&color=7B61FF"/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/InsightIQ?style=for-the-badge&logo=github&label=INSIGHTIQ%20STARS&labelColor=05050A&color=7B61FF"/>
-<img src="https://img.shields.io/github/stars/saqib-ai18/ai-data-analyst?style=for-the-badge&logo=github&label=DATA%20ANALYST%20STARS&labelColor=05050A&color=7B61FF"/>
+<table>
+<tr>
+<td align="center" width="25%">
 
-<br/><br/>
+◈ **FOLLOWERS**<br/><br/>
+<img src="https://img.shields.io/github/followers/saqib-ai18?style=flat-square&logo=github&label=&labelColor=0F0F2D&color=00D9FF"/>
 
-<a href="https://github.com/saqib-ai18?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=black"/></a>
-<a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/CONTRIBUTION_GRAPH-7B61FF?style=for-the-badge&logo=github&logoColor=white"/></a>
+</td>
+<td align="center" width="25%">
+
+◈ **SENTRA**<br/><br/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/Sentra?style=flat-square&logo=github&label=stars&labelColor=0F0F2D&color=7B61FF"/>
+
+</td>
+<td align="center" width="25%">
+
+◈ **CHURNIQ**<br/><br/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/customer-churn-prediction?style=flat-square&logo=github&label=stars&labelColor=0F0F2D&color=7B61FF"/>
+
+</td>
+<td align="center" width="25%">
+
+◈ **INSIGHTIQ**<br/><br/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/InsightIQ?style=flat-square&logo=github&label=stars&labelColor=0F0F2D&color=7B61FF"/>
+
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+
+◈ **AI DATA ANALYST**<br/><br/>
+<img src="https://img.shields.io/github/stars/saqib-ai18/ai-data-analyst?style=flat-square&logo=github&label=stars&labelColor=0F0F2D&color=7B61FF"/>
+
+</td>
+<td align="center" colspan="2">
+
+◈ **EXPLORE**<br/><br/>
+<a href="https://github.com/saqib-ai18?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-00D9FF?style=flat-square&logo=github&logoColor=black"/></a>
+<a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/CONTRIBUTIONS-7B61FF?style=flat-square&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
