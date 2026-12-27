@@ -1,4 +1,4 @@
-\<div align="center">
+<div align="center">
 
 # Hi, I'm Saqib Kolkar 👋
 
@@ -6,19 +6,19 @@
 
 Building intelligent applications and AI-powered systems — from LLM integrations and machine learning solutions to secure AI-agent infrastructure.
 
-\<br/>
+<br/>
 
-\<a href="[https://saqib-portfolio-psi.vercel.app/](https://saqib-portfolio-psi.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/saqib-kolkar-3222a6379/](https://www.linkedin.com/in/saqib-kolkar-3222a6379/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
-\<a href="[https://github.com/saqib-ai18](https://github.com/saqib-ai18)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
+<a href="https://saqib-portfolio-psi.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/saqib-ai18">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -40,26 +40,43 @@ My focus is on combining AI capabilities with reliable software engineering to c
 
 ## 🛠️ Technical Skills
 
-**Programming & Data**
+### Programming & Data
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+</p>
 
-**AI, Machine Learning & Generative AI**
+### AI, Machine Learning & Generative AI
 
-\<p>   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" alt="Generative AI"/>
+</p>
 
 `LLMs` · `Prompt Engineering` · `RAG Concepts` · `Computer Vision` · `YOLO` · `XGBoost`
 
-**Backend, Development & Infrastructure**
+### Backend, Development & Infrastructure
 
-\<p>   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
 
-\<p>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
 ---
 
@@ -111,7 +128,9 @@ Combines Pandas-based data analysis with NVIDIA Nemotron to support statistical 
 
 **Tech Stack:** Python · Streamlit · Pandas · LangChain · NVIDIA Nemotron
 
-🌐 [Live Demo](https://ai-data-analyst-vbxursw8daupwmytt9ddz6.streamlit.app/) · 💻 [Source Code](https://github.com/saqib-ai18/ai-data-analyst)
+🌐 [Live Demo](https://ai-data-analyst-vbxursw8daupwmytt9ddz6.streamlit.app/)
+
+💻 [Source Code](https://github.com/saqib-ai18/ai-data-analyst)
 
 ---
 
@@ -143,22 +162,25 @@ Features a dark cyber-inspired interface, interactive 3D particle effects, anima
 
 **Tech Stack:** React · Vite · JavaScript · CSS · Three.js · React Three Fiber
 
-🌐 [Live Website](https://saqib-portfolio-psi.vercel.app/) · 💻 [Source Code](https://github.com/saqib-ai18/saqib-portfolio)
+🌐 [Live Website](https://saqib-portfolio-psi.vercel.app/)
+
+💻 [Source Code](https://github.com/saqib-ai18/saqib-portfolio)
 
 ---
 
 ## 📊 GitHub Activity
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/saqib-ai18](https://github.com/saqib-ai18)">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=saqib-ai18\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
-\</a>
-\<a href="[https://github.com/saqib-ai18](https://github.com/saqib-ai18)">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</a>
+<a href="https://github.com/saqib-ai18">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+</a>
 
-\</div>
+<a href="https://github.com/saqib-ai18">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</a>
+
+</div>
 
 ---
 
@@ -166,9 +188,9 @@ Features a dark cyber-inspired interface, interactive 3D particle effects, anima
 
 I'm interested in connecting with developers, engineers, and teams working on Artificial Intelligence, Generative AI, LLM applications, and software engineering.
 
-\<div align="center">
+<div align="center">
 
-📧 **Email:** [saqibsaakii@gmail.com](mailto\:saqibsaakii@gmail.com)
+📧 **Email:** [saqibsaakii@gmail.com](mailto:saqibsaakii@gmail.com)
 
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/saqib-kolkar-3222a6379/)
 
@@ -176,8 +198,8 @@ I'm interested in connecting with developers, engineers, and teams working on Ar
 
 💻 **GitHub:** [Explore my work](https://github.com/saqib-ai18)
 
-\<br/>
+<br/>
 
 **Building intelligent systems. Securing AI workflows. Learning continuously.**
 
-\</div>
+</div>
