@@ -1,172 +1,174 @@
-<div align="center">
+\<div align="center">
 
-# Hey, I'm Saqib Kolkar! 👋
+# Hi, I'm Saqib Kolkar 👋
 
-### AI/ML Engineer | Generative AI | Data Analytics
+### AI Engineer | Generative AI | LLM Applications
 
-Building intelligent applications, exploring data, and turning ideas into practical AI solutions.
+Building intelligent applications and AI-powered systems — from LLM integrations and machine learning solutions to secure AI-agent infrastructure.
 
-<br/>
+\<br/>
 
-<div align="center">
+\<a href="[https://saqib-portfolio-psi.vercel.app/](https://saqib-portfolio-psi.vercel.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/saqib-kolkar-3222a6379/](https://www.linkedin.com/in/saqib-kolkar-3222a6379/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
+\<a href="[https://github.com/saqib-ai18](https://github.com/saqib-ai18)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+\</a>
 
-<a href="https://saqib-portfolio-psi.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://github.com/saqib-ai18">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+\</div>
 
-</div>
 ---
 
 ## 👨‍💻 About Me
 
-I'm an Artificial Intelligence and Machine Learning (AI/ML) engineering graduate with a Bachelor of Engineering (B.E.) degree.
+I'm an Artificial Intelligence and Machine Learning engineering graduate with a Bachelor of Engineering degree.
 
-I'm passionate about building AI-powered applications, analyzing data, and developing software that solves practical problems.
+I enjoy designing and building practical AI applications, experimenting with Large Language Models, and developing software that solves real-world problems.
 
-My interests include Generative AI, Large Language Models, Machine Learning, Computer Vision, Data Analytics, and full-stack application development.
+My focus is on combining AI capabilities with reliable software engineering to create useful, deployable applications.
 
-- 🤖 Exploring Generative AI and LLM-powered applications.
-- 📊 Working with Python, SQL, Pandas, and data analytics.
-- 🧠 Interested in Machine Learning and Computer Vision.
-- 💻 Building applications using Python and modern development frameworks.
-- 🚀 Continuously learning, experimenting, and building practical projects.
+- 🤖 Building applications powered by Generative AI and Large Language Models.
+- 🔐 Exploring AI-agent infrastructure, MCP, and application security.
+- 🧠 Developing machine learning and computer vision solutions.
+- 📊 Working with data processing, analytics, and intelligent automation.
+- 🚀 Continuously learning through hands-on projects and experimentation.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming & Data Analytics
+**Programming & Data**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\</p>
 
-### Artificial Intelligence & Machine Learning
+**AI, Machine Learning & Generative AI**
 
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge" alt="Generative AI"/>
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)"/> \</p>
 
-`Large Language Models` · `Computer Vision` · `YOLO` · `Exploratory Data Analysis`
+`LLMs` · `Prompt Engineering` · `RAG Concepts` · `Computer Vision` · `YOLO` · `XGBoost`
 
-### Development & Tools
+**Backend, Development & Infrastructure**
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)"/> \</p>
+
+\<p>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### ⚡ 1. CHURNIQ – Intelligent Customer Churn Analytics
+### 🔐 1. Sentra — MCP Security Gateway
 
-An end-to-end Machine Learning application that predicts customer churn, analyzes customer behavior, identifies high-risk customers, and generates AI-powered business insights.
+A security gateway for the Model Context Protocol (MCP) that sits between AI agents and upstream MCP servers, inspecting tool inputs and outputs before they reach the agent.
 
-Key Features:
+**Key Features**
+
+- Inspects tool arguments and upstream tool results.
+- Detects and blocks supported sensitive information.
+- Maintains per-connection secret memory.
+- Records security events using SQLite without storing raw sensitive data.
+- Uses the official MCP Python SDK and Streamable HTTP transport.
+- Containerized with Docker and deployed on Render.
+
+**Tech Stack:** Python · MCP · Streamable HTTP · SQLite · Docker · Uvicorn · Pytest
+
+🌐 [Live MCP Endpoint](https://sentra-kr6u.onrender.com/mcp) · 💻 [Source Code](https://github.com/saqib-ai18/Sentra)
+
+---
+
+### ⚡ 2. CHURNIQ — Intelligent Customer Churn Analytics
+
+An end-to-end machine learning application that predicts customer churn, analyzes customer behavior, identifies high-risk customers, and generates AI-powered business insights.
+
+**Key Features**
+
 - Interactive customer analytics dashboard.
-- Customer churn prediction using Logistic Regression and XGBoost.
+- Churn prediction using Logistic Regression and XGBoost.
 - Customer risk classification and probability analysis.
 - Model performance comparison.
 - AI-powered business analysis using NVIDIA Nemotron.
 - Actionable business insights and recommendations.
 
-Tech Stack: Python · Pandas · Scikit-learn · XGBoost · Streamlit · Plotly · NVIDIA Nemotron
+**Tech Stack:** Python · Pandas · Scikit-learn · XGBoost · Streamlit · Plotly · NVIDIA Nemotron
 
-- 🌐 [Live Demo](https://churniq-ai18.streamlit.app/)
-- 💻 [Source Code](https://github.com/saqib-ai18/customer-churn-prediction)
+🌐 [Live Demo](https://churniq-ai18.streamlit.app/) · 💻 [Source Code](https://github.com/saqib-ai18/customer-churn-prediction)
 
-### 🤖 2. AI Data Analyst Chatbot
+---
 
-An AI-powered conversational analytics application that enables users to upload CSV or Excel datasets and ask questions in natural language.
+### 🤖 3. AI Data Analyst Chatbot
 
-The application combines Pandas-based analysis with NVIDIA Nemotron to support statistical calculations, time-series analysis, data-quality reporting, and interactive visualizations.
+An AI-powered conversational analytics application that allows users to upload CSV or Excel datasets and ask questions using natural language.
+
+Combines Pandas-based data analysis with NVIDIA Nemotron to support statistical calculations, time-series analysis, data-quality reporting, and interactive visualizations.
 
 **Tech Stack:** Python · Streamlit · Pandas · LangChain · NVIDIA Nemotron
 
-- 🌐 **[Live Demo](https://ai-data-analyst-vbxursw8daupwmytt9ddz6.streamlit.app/)**
-- 💻 **[Source Code](https://github.com/saqib-ai18/ai-data-analyst)**
+🌐 [Live Demo](https://ai-data-analyst-vbxursw8daupwmytt9ddz6.streamlit.app/) · 💻 [Source Code](https://github.com/saqib-ai18/ai-data-analyst)
 
-### 🌐 3. Personal Portfolio V3
-
-A modern personal portfolio website built to showcase my technical skills, projects, and professional background with a responsive interface.
-
-**Tech Stack:** HTML5 · CSS3 · JavaScript
-
-- 🌐 **[Live Demo](https://saqib-portfolio-v3.vercel.app/)**
-- 💻 **[Source Code](https://github.com/saqib-ai18/saqib-portfolio-v3)**
+---
 
 ### 🧠 4. Automated Defect Detection System
 
-A computer vision project focused on identifying defects using object detection and analyzing model results.
+A computer vision project focused on identifying defects through object detection and analyzing model predictions.
 
 **Tech Stack:** PyTorch · YOLO · NumPy · Matplotlib · Django
 
-- 💻 **[Explore My GitHub Repositories](https://github.com/saqib-ai18)**
+💻 [Explore GitHub Repositories](https://github.com/saqib-ai18)
 
-### 🏥 5. MediTrack Pro – AI-Integrated Hospital Management System
+---
+
+### 🏥 5. MediTrack Pro — AI-Integrated Hospital Management System
 
 An AI-integrated hospital management system designed to support healthcare management through technology-driven solutions.
 
 **Tech Stack:** TypeScript
 
-- 💻 **[Source Code](https://github.com/saqib-ai18/PumpOS)**
+💻 [Source Code](https://github.com/saqib-ai18/PumpOS)
 
-### 💻 6. Personal Portfolio Website
+---
 
-A responsive portfolio website built to showcase my background, technical skills, projects, and experience.
+### 🌐 6. Personal Portfolio
+
+A responsive portfolio website showcasing my technical skills, projects, and professional background.
 
 Features a dark cyber-inspired interface, interactive 3D particle effects, animated components, and responsive navigation.
 
 **Tech Stack:** React · Vite · JavaScript · CSS · Three.js · React Three Fiber
 
-- 🌐 **[Live Website](https://saqib-portfolio-psi.vercel.app/)**
-- 💻 **[Source Code](https://github.com/saqib-ai18/saqib-portfolio)**-
+🌐 [Live Website](https://saqib-portfolio-psi.vercel.app/) · 💻 [Source Code](https://github.com/saqib-ai18/saqib-portfolio)
+
+---
 
 ## 📊 GitHub Activity
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/saqib-ai18">
-  <img src="https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&theme=tokyonight&hide_border=true" alt="Saqib's GitHub Stats"/>
-</a>
+\<a href="[https://github.com/saqib-ai18](https://github.com/saqib-ai18)">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=saqib-ai18\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats"/>
+\</a>
+\<a href="[https://github.com/saqib-ai18](https://github.com/saqib-ai18)">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+\</a>
 
-<a href="https://github.com/saqib-ai18">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-</a>
-
-</div>
+\</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with professionals, developers, and teams working in Artificial Intelligence, Machine Learning, Generative AI, Data Science, and Software Development.
+I'm interested in connecting with developers, engineers, and teams working on Artificial Intelligence, Generative AI, LLM applications, and software engineering.
 
-<div align="center">
+\<div align="center">
 
-📧 **Email:** [saqibsaakii@gmail.com](mailto:saqibsaakii@gmail.com)
+📧 **Email:** [saqibsaakii@gmail.com](mailto\:saqibsaakii@gmail.com)
 
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/saqib-kolkar-3222a6379/)
 
@@ -174,8 +176,8 @@ I'm interested in connecting with professionals, developers, and teams working i
 
 💻 **GitHub:** [Explore my work](https://github.com/saqib-ai18)
 
-<br/>
+\<br/>
 
-*Building. Learning. Innovating with AI.*
+**Building intelligent systems. Securing AI workflows. Learning continuously.**
 
-</div>
+\</div>
