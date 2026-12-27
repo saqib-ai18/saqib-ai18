@@ -198,6 +198,16 @@ Something new is being engineered. Watch this space.
 
 </div>
 
+---
+
+## `05` / ESTABLISH CONNECTION
+
+<div align="center">
+
+**Building something ambitious with AI? Let's talk.**
+
+<br/>
+
 <a href="https://saqib-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-2DD4BF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 <a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-A78BFA?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
 <a href="mailto:saqibsaakii@gmail.com"><img src="https://img.shields.io/badge/EMAIL-saqibsaakii%40gmail.com-2DD4BF?style=for-the-badge&logo=gmail&logoColor=black"/></a>
