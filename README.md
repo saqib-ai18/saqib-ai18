@@ -1,272 +1,220 @@
-<!-- ===================================================== -->
-<!--                    NEURAL SYSTEMS                     -->
-<!-- ===================================================== -->
-
-<!-- ======================== HERO ======================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090F,50:151536,100:00D9FF&text=SAQIB%20KOLKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20GENERATIVE%20AI%20%7C%20DATA%20ANALYTICS&descAlignY=58&descSize=14&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:05050A,40:0F0F2D,75:1B1B4B,100:00D9FF&text=SAQIB%20KOLKAR&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20AGENTIC%20SYSTEMS&descAlignY=60&descSize=16&descColor=00D9FF&animation=twinkling" />
 
 <br/>
 
-<a href="https://saqib-portfolio-psi.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/">
-  <img src="https://img.shields.io/badge/LINKEDIN-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:saqibsaakii@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT-00D9FF?style=for-the-badge&logo=gmail&logoColor=black"/>
-</a>
-<a href="https://github.com/saqib-ai18">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&multiline=true&width=800&height=90&lines=%3E+Building+intelligent+systems+that+think+and+act;%3E+Engineering+LLM-powered+applications+for+production;%3E+Designing+AI+agents+and+MCP+infrastructure;%3E+Turning+raw+data+into+decisions" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Engineering+LLM-Powered+Applications;Exploring+AI+Agents+%26+MCP;Transforming+Data+Into+Insights;Turning+Ideas+Into+Working+Software" />
+<a href="https://saqib-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/"><img src="https://img.shields.io/badge/LINKEDIN-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:saqibsaakii@gmail.com"><img src="https://img.shields.io/badge/CONTACT-00D9FF?style=for-the-badge&logo=gmail&logoColor=black"/></a>
+<a href="https://github.com/saqib-ai18"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
 ---
 
-<!-- ======================= PROFILE ====================== -->
-
-## `01` / SYSTEM PROFILE
+## `>_` SYSTEM PROFILE
 
 ```yaml
 identity:
-  name: Saqib Kolkar
-  role: AI Engineer
-  education: B.E. Artificial Intelligence & Machine Learning
+  name:       Saqib Kolkar
+  role:       AI Engineer
+  education:  B.E. Artificial Intelligence & Machine Learning
+  base:       Bengaluru, India
 
-engineering_focus:
-  - Generative AI & LLM Applications
-  - AI Agents & MCP Infrastructure
-  - Machine Learning
-  - Backend Engineering
+core_modules:
+  generative_ai:   [LLM applications, RAG, NVIDIA NIM, LangChain]
+  agentic_systems: [AI agents, Model Context Protocol (MCP), tool orchestration]
+  ai_security:     [MCP gateways, sensitive-data detection, audit trails]
+  data_intel:      [Python, SQL, predictive analytics, BI dashboards]
+  backend:         [FastAPI, Django, PostgreSQL, Docker]
 
-data_analytics:
-  - Python & SQL
-  - Data Analysis & Visualization
-  - Exploratory Data Analysis
-  - Business Intelligence
-  - Predictive Analytics
+current_focus:
+  - Secure infrastructure for autonomous AI agents
+  - Production-grade LLM applications
+  - Predictive analytics powered by ML and GenAI
 
-interests:
-  - AI Security
-  - Agentic Systems
-  - Production-oriented AI Applications
-  - Intelligent Data Solutions
-
-mindset: Build. Experiment. Engineer. Improve.
+status: ONLINE  ▸  mindset: build · experiment · engineer · improve
 ```
 
-I enjoy building intelligent applications that combine AI capabilities with practical software engineering. My interests span LLM-powered systems, AI-agent infrastructure, machine learning, data analytics, and the engineering challenges behind deploying reliable applications.
+I build software where AI is a working part of the system, not a feature bolted on top. My work sits at the intersection of LLM applications, agent infrastructure, machine learning, and the engineering discipline needed to make these systems reliable, secure, and deployable.
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->
-
-## `02` / TECHNOLOGY MATRIX
+## `01` / CAPABILITY MATRIX
 
 <div align="center">
 
-### `01` — PROGRAMMING & DATA
-
-<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-
-<br/><br/>
-
-### `02` — AI / MACHINE LEARNING / GENERATIVE AI
-
+<img src="https://skillicons.dev/icons?i=python,ts,js,sql&theme=dark" />
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-7B61FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Generative_AI-00D9FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/NVIDIA_NIM-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
-<img src="https://img.shields.io/badge/MCP-7B61FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square"/>
-
-<br/><br/>
-
-### `03` — DATA ANALYTICS & VISUALIZATION
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-
-<br/><br/>
-
-### `04` — BACKEND & DATABASES
-
 <img src="https://skillicons.dev/icons?i=fastapi,django,postgres,sqlite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux&theme=dark" />
 
 <br/><br/>
 
-### `05` — TOOLS & INFRASTRUCTURE
-
-<img src="https://skillicons.dev/icons?i=docker,aws,git,github,vscode,linux&theme=dark" />
+<img src="https://img.shields.io/badge/LLMs-7B61FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative_AI-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-7B61FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/NVIDIA_NIM-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
 </div>
 
 ---
 
-<!-- ====================== PROJECTS ====================== -->
+## `02` / FLAGSHIP SYSTEM: SENTRA
 
-## `03` / ENGINEERING SHOWCASE
-
-### ◈ 01 — SENTRA
-
-**MCP Security Gateway**
+### ◈ MCP Security Gateway for AI Agents
 
 <img src="https://img.shields.io/badge/AI_SECURITY-00D9FF?style=flat-square"/>
 <img src="https://img.shields.io/badge/MCP_INFRASTRUCTURE-7B61FF?style=flat-square"/>
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square"/>
 
-A security gateway between AI agents and upstream Model Context Protocol servers. It inspects tool arguments and results to identify and block supported sensitive information.
+Sentra sits between AI agents and upstream Model Context Protocol servers, inspecting every tool call before it leaves and every result before it returns.
 
-**Core capabilities**
+```mermaid
+flowchart LR
+    A[AI Agent] -->|tool call| S{{Sentra Gateway}}
+    S -->|inspect args| U[Upstream MCP Servers]
+    U -->|result| S
+    S -->|inspect response| A
+    S -.->|audit events, no raw secrets| D[(SQLite Audit Log)]
+    S -.->|block on detection| X[🛑 Blocked]
+```
 
-- Tool argument and response inspection.
-- Sensitive information detection and blocking.
-- Per-connection secret memory.
-- SQLite security audit events without storing raw sensitive data.
-- Streamable HTTP transport using the official MCP Python SDK.
-- Docker-based deployment.
+**Capabilities**
 
-**Technology:** `Python` `MCP` `SQLite` `Docker` `Uvicorn` `Pytest`
+- Inspects tool arguments and responses for sensitive information.
+- Blocks detected secrets and keeps per-connection secret memory.
+- Logs SQLite audit events without storing raw sensitive data.
+- Streamable HTTP transport built on the official MCP Python SDK.
+- Containerized with Docker, tested with Pytest.
 
-[↗ SOURCE CODE](https://github.com/saqib-ai18/Sentra) &nbsp; | &nbsp; [↗ LIVE ENDPOINT](https://sentra-kr6u.onrender.com/mcp)
+**Stack:** `Python` `MCP` `SQLite` `Docker` `Uvicorn` `Pytest`
+
+[↗ SOURCE](https://github.com/saqib-ai18/Sentra) &nbsp;·&nbsp; [↗ LIVE ENDPOINT](https://sentra-kr6u.onrender.com/mcp)
 
 ---
 
-### ◈ 02 — CHURNIQ
+## `03` / DEPLOYED APPLICATIONS
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ CHURNIQ
 **Intelligent Customer Churn Analytics**
 
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-7B61FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/PREDICTIVE_ANALYTICS-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/ML-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/PREDICTIVE-00D9FF?style=flat-square"/>
 
-An end-to-end machine learning application that predicts customer churn, identifies high-risk customers, and generates AI-powered business insights.
+End-to-end ML application that predicts churn, flags high-risk customers, and generates AI-driven business insights.
 
-**Core capabilities**
+- Logistic Regression and XGBoost models
+- Churn probability and risk classification
+- Interactive dashboard with model comparison
+- NVIDIA Nemotron-powered insights
 
-- Logistic Regression and XGBoost models.
-- Customer churn probability and risk classification.
-- Interactive analytics dashboard.
-- Model performance comparison.
-- NVIDIA Nemotron-powered business insights.
+`Python` `Pandas` `Scikit-learn` `XGBoost` `Streamlit` `Plotly`
 
-**Technology:** `Python` `Pandas` `Scikit-learn` `XGBoost` `Streamlit` `Plotly`
+[↗ SOURCE](https://github.com/saqib-ai18/customer-churn-prediction) · [↗ LIVE](https://churniq-ai18.streamlit.app/)
 
-[↗ SOURCE CODE](https://github.com/saqib-ai18/customer-churn-prediction) &nbsp; | &nbsp; [↗ LIVE DEMO](https://churniq-ai18.streamlit.app/)
+</td>
+<td width="50%" valign="top">
 
----
-
-### ◈ 03 — INSIGHTIQ
-
-**AI-Powered Data Analysis Platform**
-
-<img src="https://img.shields.io/badge/GENERATIVE_AI-00D9FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/FULL_STACK-7B61FF?style=flat-square"/>
-
-An AI-powered data analysis application combining a modern frontend, Python backend, analytical processing, and LLM integration.
-
-**Core capabilities**
-
-- Natural-language data analysis.
-- Pandas and DuckDB data processing.
-- NVIDIA NIM integration.
-- Interactive web application.
-
-**Technology:** `Python` `FastAPI` `React` `TypeScript` `Pandas` `DuckDB` `NVIDIA NIM`
-
-[↗ SOURCE CODE](https://github.com/saqib-ai18/InsightIQ)
-
----
-
-### ◈ 04 — AI DATA ANALYST
-
+### ◈ AI DATA ANALYST
 **Conversational Data Analytics**
 
-<img src="https://img.shields.io/badge/LLM_APPLICATION-7B61FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/DATA_ANALYTICS-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLM_APP-7B61FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/DATA-00D9FF?style=flat-square"/>
 
-A conversational analytics application that allows users to upload datasets and explore them through natural-language questions.
+Upload a dataset and explore it through natural-language questions.
 
-**Core capabilities**
+- CSV and Excel analysis
+- Automated profiling and EDA
+- Natural-language querying over datasets
+- Statistical analysis and interactive visuals
 
-- CSV and Excel file analysis.
-- Automated data profiling and exploratory analysis.
-- Natural-language interaction with datasets.
-- Statistical analysis and interactive visualizations.
+`Python` `Streamlit` `Pandas` `LangChain` `NVIDIA Nemotron` `Plotly`
 
-**Technology:** `Python` `Streamlit` `Pandas` `LangChain` `NVIDIA Nemotron` `Plotly`
+[↗ SOURCE](https://github.com/saqib-ai18/ai-data-analyst) · [↗ LIVE](https://ai-data-analyst-vbxursw8daupwmytt9ddz6.streamlit.app/)
 
-[↗ SOURCE CODE](https://github.com/saqib-ai18/ai-data-analyst) &nbsp; | &nbsp; [↗ LIVE DEMO](https://ai-data-analyst-vbxursw8daupwmytt9ddz6.streamlit.app/)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ INSIGHTIQ
+**AI-Powered Data Analysis Platform**
+
+<img src="https://img.shields.io/badge/GEN_AI-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/FULL_STACK-7B61FF?style=flat-square"/>
+
+Full-stack platform pairing a modern frontend with a Python backend and LLM-driven analysis.
+
+- Natural-language data analysis
+- Pandas and DuckDB processing
+- NVIDIA NIM integration
+- Interactive web application
+
+`Python` `FastAPI` `React` `TypeScript` `Pandas` `DuckDB` `NVIDIA NIM`
+
+[↗ SOURCE](https://github.com/saqib-ai18/InsightIQ)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ RESERVED
+**Next system in development**
+
+<img src="https://img.shields.io/badge/IN_DEVELOPMENT-7B61FF?style=flat-square"/>
+
+Something new is being engineered. Watch this space.
+
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ====================== ANALYTICS ==================== -->
-
-## `04` / GITHUB ANALYTICS
+## `04` / TELEMETRY
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&hide_border=true&bg_color=09090F&title_color=00D9FF&icon_color=7B61FF&text_color=FFFFFF&ring_color=00D9FF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&hide_border=true&bg_color=09090F&title_color=00D9FF&text_color=FFFFFF" />
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=saqib-ai18&theme=transparent&hide_border=true&ring=00D9FF&fire=7B61FF&currStreakLabel=00D9FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saqib-ai18&show_icons=true&hide_border=true&bg_color=05050A&title_color=00D9FF&icon_color=7B61FF&text_color=FFFFFF&ring_color=00D9FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=compact&hide_border=true&bg_color=05050A&title_color=00D9FF&text_color=FFFFFF" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=saqib-ai18&bg_color=09090f&color=00d9ff&line=7b61ff&point=ffffff&area=true&hide_border=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=saqib-ai18&bg_color=05050A&color=00d9ff&line=7b61ff&point=ffffff&area=true&hide_border=true" />
 
 </div>
 
 ---
 
-<!-- ======================= CONNECT ====================== -->
-
-## `05` / CONNECT
+## `05` / ESTABLISH CONNECTION
 
 <div align="center">
 
-**Have an interesting AI project or engineering opportunity? Let's connect.**
+**Building something ambitious with AI? Let's talk.**
+
+<br/>
+
+<a href="https://saqib-portfolio-psi.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:saqibsaakii@gmail.com"><img src="https://img.shields.io/badge/EMAIL-saqibsaakii%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
-<a href="https://saqib-portfolio-psi.vercel.app/">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-
-<a href="https://www.linkedin.com/in/saqib-kolkar-3222a6379/">
-  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="mailto:saqibsaakii@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-saQibsaakii%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00D9FF,50:151536,100:09090F"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00D9FF,40:1B1B4B,75:0F0F2D,100:05050A"/>
 
 **ENGINEERING THE NEXT GENERATION OF INTELLIGENT SYSTEMS.**
 
