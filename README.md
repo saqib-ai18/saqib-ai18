@@ -189,9 +189,11 @@ Something new is being engineered. Watch this space.
 
 <div align="center">
 
-<img src="https://quickchart.io/chart?c={type:'doughnut',data:{labels:['Python','CSS','TypeScript'],datasets:[{data:[5,2,1],backgroundColor:['%232DD4BF','%23A78BFA','%2338BDF8']}]},options:{plugins:{legend:{position:'right',labels:{color:'%23E5E7EB'}}}}}&backgroundColor=%23111A33&width=520&height=300" width="520" alt="Primary languages donut chart"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=donut&theme=transparent&hide_border=true&title_color=2DD4BF&text_color=E5E7EB&bg_color=111A33" width="520" alt="Most used programming languages"/>
 
-**74 total commits**
+<!-- total-commits:start -->
+**74 public commits**
+<!-- total-commits:end -->
 
 <br/>
 
