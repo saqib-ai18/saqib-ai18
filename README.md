@@ -189,7 +189,7 @@ Something new is being engineered. Watch this space.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saqib-ai18&layout=donut&theme=transparent&hide_border=true&title_color=2DD4BF&text_color=E5E7EB&bg_color=111A33" width="520" alt="Most used programming languages"/>
+<img src="./assets/language-stats.svg" width="640" alt="Most used programming languages across public repositories"/>
 
 <!-- total-commits:start -->
 **91 public commits**
