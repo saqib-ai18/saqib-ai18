@@ -12,27 +12,139 @@ permissions:
   contents: write
 
 jobs:
-  update-commit-count:
+  update-telemetry:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Refresh public commit count
+      - name: Refresh language statistics and public commit count
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           count="$(gh api -X GET -H 'Accept: application/vnd.github+json' search/commits -f q='author:saqib-ai18' --jq '.total_count')"
 
           python - "$count" <<'PY'
+          from collections import defaultdict
+          from html import escape
           from pathlib import Path
+          import json
+          import math
+          import os
           import re
           import sys
+          from urllib.request import Request, urlopen
+
+          username = "saqib-ai18"
+          token = os.environ["GH_TOKEN"]
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "Authorization": f"Bearer {token}",
+              "X-GitHub-Api-Version": "2022-11-28",
+          }
+
+          def get_json(url):
+              request = Request(url, headers=headers)
+              with urlopen(request, timeout=30) as response:
+                  return json.load(response)
+
+          totals = defaultdict(int)
+          page = 1
+          while True:
+              repositories = get_json(
+                  f"https://api.github.com/users/{username}/repos"
+                  f"?type=owner&per_page=100&page={page}"
+              )
+              if not repositories:
+                  break
+
+              for repo in repositories:
+                  if repo["private"] or repo["fork"] or repo["archived"]:
+                      continue
+                  languages = get_json(repo["languages_url"])
+                  for language, byte_count in languages.items():
+                      totals[language] += byte_count
+
+              if len(repositories) < 100:
+                  break
+              page += 1
+
+          if not totals:
+              raise SystemExit("GitHub returned no language data for eligible repositories.")
+
+          ranked = sorted(totals.items(), key=lambda item: item[1], reverse=True)
+          top = ranked[:5]
+          if len(ranked) > 5:
+              top.append(("Other", sum(value for _, value in ranked[5:])))
+
+          palette = {
+              "Python": "#3572A5",
+              "TypeScript": "#3178C6",
+              "JavaScript": "#F1E05A",
+              "HTML": "#E34C26",
+              "CSS": "#663399",
+              "Jupyter Notebook": "#DA5B0B",
+              "Java": "#B07219",
+              "C++": "#F34B7D",
+              "C": "#555555",
+              "Go": "#00ADD8",
+              "Shell": "#89E051",
+              "Rust": "#DEA584",
+              "Dockerfile": "#384D54",
+              "HCL": "#844FBA",
+              "Other": "#A78BFA",
+          }
+          colors = [palette.get(name, "#2DD4BF") for name, _ in top]
+          total = sum(value for _, value in top)
+          circumference = 2 * math.pi * 82
+          offset = 0
+          segments = []
+          legend = []
+          for index, ((name, value), color) in enumerate(zip(top, colors)):
+              length = circumference * value / total
+              segments.append(
+                  f'<circle cx="125" cy="125" r="82" fill="none" '
+                  f'stroke="{color}" stroke-width="28" '
+                  f'stroke-dasharray="{length:.2f} {circumference - length:.2f}" '
+                  f'stroke-dashoffset="{-offset:.2f}" transform="rotate(-90 125 125)"/>'
+              )
+              offset += length
+              percent = value / total * 100
+              y = 58 + index * 42
+              legend.append(
+                  f'<circle cx="270" cy="{y}" r="6" fill="{color}"/>'
+                  f'<text x="286" y="{y + 5}" class="label">{escape(name)}</text>'
+                  f'<text x="570" y="{y + 5}" class="value">{percent:.1f}%</text>'
+              )
+
+          svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+          <title id="title">Most used programming languages</title>
+          <desc id="desc">Language distribution across public, non-fork, non-archived repositories owned by {username}.</desc>
+          <rect width="640" height="300" rx="16" fill="#111A33"/>
+          <style>
+            .heading {{ font: 600 16px Arial, sans-serif; fill: #2DD4BF; }}
+            .label {{ font: 14px Arial, sans-serif; fill: #E5E7EB; }}
+            .value {{ font: 13px Arial, sans-serif; fill: #A78BFA; text-anchor: end; }}
+            .center {{ font: 600 22px Arial, sans-serif; fill: #FFFFFF; text-anchor: middle; }}
+            .sub {{ font: 11px Arial, sans-serif; fill: #9CA3AF; text-anchor: middle; }}
+          </style>
+          <text x="28" y="32" class="heading">LANGUAGE DISTRIBUTION</text>
+          {''.join(segments)}
+          <circle cx="125" cy="125" r="58" fill="#111A33"/>
+          <text x="125" y="122" class="center">{len(totals)}</text>
+          <text x="125" y="143" class="sub">LANGUAGES</text>
+          {''.join(legend)}
+          <text x="28" y="276" class="sub" text-anchor="start">Public repositories · Updated automatically</text>
+          </svg>
+          """
+
+          output = Path("assets/language-stats.svg")
+          output.parent.mkdir(parents=True, exist_ok=True)
+          output.write_text(svg, encoding="utf-8")
 
           readme = Path("README.md")
           content = readme.read_text(encoding="utf-8")
           count = int(sys.argv[1])
-
           pattern = re.compile(
               r"(<!-- total-commits:start -->\s*\*\*)\d+( public commits)(\*\*\s*<!-- total-commits:end -->)"
           )
@@ -41,21 +153,20 @@ jobs:
               content,
               count=1,
           )
-
           if replacements != 1:
               raise SystemExit("Could not find the total-commits markers in README.md.")
+          readme.write_text(updated, encoding="utf-8")
 
-          if updated != content:
-              readme.write_text(updated, encoding="utf-8")
+          print(f"Aggregated {len(totals)} languages across eligible public repositories.")
           PY
 
-          if git diff --quiet -- README.md; then
-            echo "Commit count is already up to date."
+          if git diff --quiet -- README.md assets/language-stats.svg; then
+            echo "Telemetry is already up to date."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: update public commit count"
+          git add README.md assets/language-stats.svg
+          git commit -m "chore: refresh profile telemetry"
           git push
