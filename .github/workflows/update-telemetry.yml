@@ -168,5 +168,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/language-stats.svg
+          if git diff --cached --quiet; then
+            echo "No telemetry changes to commit."
+            exit 0
+          fi
           git commit -m "chore: refresh profile telemetry"
+
+          # Another workflow or manual update may have pushed while this job ran.
+          git pull --rebase origin main
           git push
