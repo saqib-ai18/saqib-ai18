@@ -22,7 +22,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          count="$(gh api -H 'Accept: application/vnd.github+json' search/commits -f q='author:saqib-ai18' --jq '.total_count')"
+          count="$(gh api -X GET -H 'Accept: application/vnd.github+json' search/commits -f q='author:saqib-ai18' --jq '.total_count')"
 
           python - "$count" <<'PY'
           from pathlib import Path
